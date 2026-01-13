@@ -1,0 +1,33 @@
+.product-class{
+    width: 200px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    text-align: center;
+    padding: 15px;
+    transition: transform 0.3s;
+}
+
+.product-class:hover{
+    transform: translateY(-10px);
+}
+
+.product-class img{
+    width:100%;
+    border-radius: 10px;
+}
+
+.product-class button{
+    padding: 5px 10px;
+    background-color: #e67e22;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+
+.product-class button:hover{
+    background-color: #ea8e41;
+    transform: scale(1.1);
+}
